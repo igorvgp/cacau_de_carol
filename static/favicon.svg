@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Cacau de Carol">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d3d20" />
+      <stop offset="0.55" stop-color="#8a4f2b" />
+      <stop offset="1" stop-color="#b5733f" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)" />
+
+  <!-- Raio de sol -->
+  <g stroke="#f7ecdb" stroke-width="9" stroke-linecap="round" opacity="0.5">
+    <line x1="111.1" y1="196.2" x2="58.0" y2="181.9" />
+    <line x1="131.3" y1="151.6" x2="85.6" y2="121.0" />
+    <line x1="164.6" y1="116.0" x2="131.2" y2="72.4" />
+    <line x1="207.8" y1="92.9" x2="190.2" y2="40.9" />
+    <line x1="256.0" y1="85.0" x2="256.0" y2="30.0" />
+    <line x1="304.2" y1="92.9" x2="321.8" y2="40.9" />
+    <line x1="347.4" y1="116.0" x2="380.8" y2="72.4" />
+    <line x1="380.7" y1="151.6" x2="426.4" y2="121.0" />
+    <line x1="400.9" y1="196.2" x2="454.0" y2="181.9" />
+  </g>
+
+  <!-- Vagem de cacau -->
+  <path d="M256 140 C210 200 188 265 188 316 C188 376 216 426 256 452 C296 426 324 376 324 316 C324 265 302 200 256 140 Z" fill="#f7ecdb" />
+  <path d="M256 150 V116" stroke="#f7ecdb" stroke-width="11" stroke-linecap="round" fill="none" />
+  <g stroke="#8a4f2b" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M256 158 V438" />
+    <path d="M256 250 L302 286 M256 250 L210 286" />
+    <path d="M256 312 L312 348 M256 312 L200 348" />
+    <path d="M256 374 L300 408 M256 374 L212 408" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "Cacau de Carol",
+  "short_name": "Cacau de Carol",
+  "description": "Gestão de confeitaria: ingredientes, receitas, montagem e precificação de bolos.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf3e7",
+  "theme_color": "#8a4f2b",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
